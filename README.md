@@ -1,6 +1,7 @@
 ## About Me
 
-Hi, I'm Harsh Mehra. I'm a Data Analyst focused on driving business solutions through data-driven insights. I leverage SQL, Python, and Power BI to clean, analyze, and visualize data, turning raw information into strategic answers. Explore my repositories to see how I tackle real-world problems. Let's connect on LinkedIn to discuss the future of data.
+Hi, I'm Harsh Mehra. I'm a Data Analyst focused on driving business solutions through data-driven insights. I leverage SQL, Python, and Power BI to clean, analyze, and visualize data, turning raw information into strategic answers. Explore my repositories to see how I tackle real-world problems. 
+Let's connect on LinkedIn to discuss the future of data!!
 
 ## My Skills
 
